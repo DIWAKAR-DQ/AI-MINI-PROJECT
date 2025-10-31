@@ -1,0 +1,70 @@
+{
+  "greeting": {
+    "keywords": ["hi", "hello", "hey", "good morning", "good evening"],
+    "response": "Hello! I'm your AI Assistant. How can I help you?"
+  },
+  "ai_definition": {
+    "keywords": ["what", "is", "ai", "artificial", "intelligence"],
+    "response": "Artificial Intelligence (AI) is the simulation of human intelligence by machines."
+  },
+  "bfs": {
+    "keywords": ["bfs", "breadth", "first", "search", "traversal"],
+    "response": "Breadth First Search (BFS) explores all nodes level by level, using a queue data structure."
+  },
+  "dfs": {
+    "keywords": ["dfs", "depth", "first", "search"],
+    "response": "Depth First Search (DFS) explores as far as possible along one branch before backtracking, using a stack."
+  },
+  "a_star": {
+    "keywords": ["a*", "a star", "a-star", "path", "heuristic"],
+    "response": "A* algorithm finds the shortest path using both path cost (g) and heuristic (h). It’s widely used in maps and games."
+  },
+  "greedy": {
+    "keywords": ["greedy", "algorithm", "optimal", "path"],
+    "response": "Greedy algorithms make locally optimal choices at each step, aiming for a global optimum."
+  },
+  "minimax": {
+    "keywords": ["minimax", "game", "tree", "decision"],
+    "response": "Minimax is a decision-making algorithm used in games to minimize loss while maximizing gain."
+  },
+  "alpha_beta": {
+    "keywords": ["alpha", "beta", "pruning", "tic-tac-toe"],
+    "response": "Alpha-Beta Pruning optimizes Minimax by skipping unnecessary branches in the game tree."
+  },
+  "n_queens": {
+    "keywords": ["n", "queen", "queens", "chess", "backtracking"],
+    "response": "The N-Queens problem places N queens on a chessboard so that no two queens attack each other, solved using backtracking."
+  },
+  "hill_climbing": {
+    "keywords": ["hill", "climbing", "local", "search", "optimization"],
+    "response": "Hill Climbing is a local search algorithm that iteratively improves a solution by moving towards higher-value states."
+  },
+  "forward_chaining": {
+    "keywords": ["forward", "chaining", "inference", "rules"],
+    "response": "Forward Chaining is a reasoning method that starts from known facts and applies inference rules to reach conclusions."
+  },
+  "backward_chaining": {
+    "keywords": ["backward", "chaining", "reasoning", "goal"],
+    "response": "Backward Chaining starts from a goal and works backward to determine which facts must be true."
+  },
+  "bayes_theorem": {
+    "keywords": ["bayes", "theorem", "probability", "conditional"],
+    "response": "Bayes' Theorem describes the probability of an event based on prior knowledge of related conditions."
+  },
+  "naive_bayes": {
+    "keywords": ["naive", "bayes", "classifier"],
+    "response": "Naive Bayes is a probabilistic machine learning algorithm that assumes all features are independent."
+  },
+  "wumpus_world": {
+    "keywords": ["wumpus", "world", "game", "agent"],
+    "response": "Wumpus World is a knowledge-based AI game where agents use logic to navigate a cave while avoiding pits and a monster."
+  },
+  "chatbot": {
+    "keywords": ["chatbot", "project", "ai", "assistant"],
+    "response": "An AI ChatBot uses NLP and reasoning algorithms to simulate human-like conversation and provide intelligent answers."
+  },
+  "bye": {
+    "keywords": ["bye", "goodbye", "exit", "see you"],
+    "response": "Goodbye! Have a wonderful day 😊"
+  }
+}
